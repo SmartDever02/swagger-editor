@@ -520,11 +520,20 @@ These environment variables will get baked in during build time into build artif
 
 Environment variables currently available:
 
-| Variable name               |                                                Description                                                 |
-|-----------------------------|:----------------------------------------------------------------------------------------------------------:|
-| `REACT_APP_DEFINITION_FILE` | Specifies a local file path, and the specified file must also be present in the `/public/static` directory |
-| `REACT_APP_DEFINITION_URL`  | Specifies a remote URL. This environment variable currently takes precedence over `REACT_APP_SWAGGER_FILE` |
-| `REACT_APP_VERSION`         |              Specifies the version of this app. The version is read from `package.json` file.              |
+| Variable name                                   |                                                Description                                                 |
+|-------------------------------------------------|:----------------------------------------------------------------------------------------------------------:|
+| `REACT_APP_DEFINITION_FILE`                     | Specifies a local file path, and the specified file must also be present in the `/public/static` directory |
+| `REACT_APP_DEFINITION_URL`                      | Specifies a remote URL. This environment variable currently takes precedence over `REACT_APP_SWAGGER_FILE` |
+| `REACT_APP_VERSION`                             | Specifies the version of this app. The version is read from `package.json` file.              |
+| `REACT_APP_OPENAPI_20_CONVERTER_URL`            | Specifies the URL for OpenAPI 2.0 to 3.0 converter API. Defaults to `https://converter.swagger.io/api/convert` |
+| `REACT_APP_OPENAPI_3_GENERATOR_SERVER_LIST_URL` | Specifies the URL for OpenAPI 3.0 server generator list API. Defaults to `https://generator3.swagger.io/api/servers` |
+| `REACT_APP_OPENAPI_3_GENERATE_SERVER_URL`       | Specifies the URL for OpenAPI 3.0 server code generation API. Defaults to `https://generator3.swagger.io/api/generate` |
+| `REACT_APP_OPENAPI_3_GENERATOR_CLIENT_LIST_URL` | Specifies the URL for OpenAPI 3.0 client generator list API. Defaults to `https://generator3.swagger.io/api/clients` |
+| `REACT_APP_OPENAPI_3_GENERATE_CLIENT_URL`       | Specifies the URL for OpenAPI 3.0 client code generation API. Defaults to `https://generator3.swagger.io/api/generate` |
+| `REACT_APP_OPENAPI_2_GENERATOR_SERVER_LIST_URL` | Specifies the URL for OpenAPI 2.0 server generator list API. Defaults to `https://generator.swagger.io/api/gen/servers` |
+| `REACT_APP_OPENAPI_2_GENERATE_SERVER_URL`       | Specifies the URL for OpenAPI 2.0 server code generation API. Defaults to `https://generator.swagger.io/api/gen/servers` |
+| `REACT_APP_OPENAPI_2_GENERATOR_CLIENT_LIST_URL` | Specifies the URL for OpenAPI 2.0 client generator list API. Defaults to `https://generator.swagger.io/api/gen/clients` |
+| `REACT_APP_OPENAPI_2_GENERATE_CLIENT_URL`       | Specifies the URL for OpenAPI 2.0 client code generation API. Defaults to `https://generator.swagger.io/api/gen/clients` |
 
 Sample environment variable values can be found in `.env` file. For more information about using
 environment variables, please refer to [adding Custom Environment Variables](https://create-react-app.dev/docs/adding-custom-environment-variables/)
